@@ -1,5 +1,4 @@
 # Welcome to the PomodoroFocusTimer wiki!
-**Ryan Mitcham - 2023**
 
 Here you can find installation and usage instructions for this project.
 
